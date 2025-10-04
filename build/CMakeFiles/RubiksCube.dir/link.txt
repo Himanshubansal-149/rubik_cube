@@ -1,0 +1,3 @@
+"C:\Program Files\CMake\bin\cmake.exe" -E rm -f CMakeFiles\RubiksCube.dir/objects.a
+C:\msys64\ucrt64\bin\ar.exe qc CMakeFiles\RubiksCube.dir/objects.a @CMakeFiles\RubiksCube.dir\objects1.rsp
+C:\msys64\ucrt64\bin\g++.exe -g -Wl,--whole-archive CMakeFiles\RubiksCube.dir/objects.a -Wl,--no-whole-archive -o RubiksCube.exe -Wl,--out-implib,libRubiksCube.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\RubiksCube.dir\linkLibs.rsp

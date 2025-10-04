@@ -1,0 +1,26 @@
+[
+{
+  "directory": "C:/Users/HP/OneDrive/Desktop/rubik_cube/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe   -g -std=gnu++11 -o CMakeFiles\\RubiksCube.dir\\main.cpp.obj -c C:\\Users\\HP\\OneDrive\\Desktop\\rubik_cube\\main.cpp",
+  "file": "C:/Users/HP/OneDrive/Desktop/rubik_cube/main.cpp",
+  "output": "CMakeFiles/RubiksCube.dir/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/HP/OneDrive/Desktop/rubik_cube/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe   -g -std=gnu++11 -o CMakeFiles\\RubiksCube.dir\\RubiksCube.cpp.obj -c C:\\Users\\HP\\OneDrive\\Desktop\\rubik_cube\\RubiksCube.cpp",
+  "file": "C:/Users/HP/OneDrive/Desktop/rubik_cube/RubiksCube.cpp",
+  "output": "CMakeFiles/RubiksCube.dir/RubiksCube.cpp.obj"
+},
+{
+  "directory": "C:/Users/HP/OneDrive/Desktop/rubik_cube/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe   -g -std=gnu++11 -o CMakeFiles\\RubiksCube.dir\\solve.cpp.obj -c C:\\Users\\HP\\OneDrive\\Desktop\\rubik_cube\\solve.cpp",
+  "file": "C:/Users/HP/OneDrive/Desktop/rubik_cube/solve.cpp",
+  "output": "CMakeFiles/RubiksCube.dir/solve.cpp.obj"
+},
+{
+  "directory": "C:/Users/HP/OneDrive/Desktop/rubik_cube/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe   -g -std=gnu++11 -o CMakeFiles\\RubiksCube.dir\\display.cpp.obj -c C:\\Users\\HP\\OneDrive\\Desktop\\rubik_cube\\display.cpp",
+  "file": "C:/Users/HP/OneDrive/Desktop/rubik_cube/display.cpp",
+  "output": "CMakeFiles/RubiksCube.dir/display.cpp.obj"
+}
+]

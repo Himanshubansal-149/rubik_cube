@@ -1,0 +1,3 @@
+C:/Users/HP/OneDrive/Desktop/rubik_cube/build/CMakeFiles/RubiksCube.dir
+C:/Users/HP/OneDrive/Desktop/rubik_cube/build/CMakeFiles/edit_cache.dir
+C:/Users/HP/OneDrive/Desktop/rubik_cube/build/CMakeFiles/rebuild_cache.dir
